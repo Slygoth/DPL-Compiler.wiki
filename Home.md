@@ -1,14 +1,14 @@
 DPL GRAMMAR
 
-1. extn- dox o r doc
-2. eol -;
-3.par- *
-4.version
-5.new line \n
-6.tabs \t
-7.variables- any string of characters
-8.numbers
-9.special characters- any special characters
+1. extn- dox or doc
+1. eol -;
+1. par- *
+1. version
+1. new line \n
+1. tabs \t
+1. variables- any string of characters
+1. numbers
+1. special characters- any special characters
 
 Rules
 1. Every sentence starts with a capital letter and ends with an eol (end of line)
