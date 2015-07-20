@@ -1,19 +1,71 @@
-DPL GRAMMAR
+Grammar for “.txt” file
+Sentence	               CapitalLetter, EOL
+Paragraphs		  \t, CapitalLetter, EOL
+Strings            	   any string
+NUMBERS	   1,2,3,4,5,6,7,8,9
+OpenBraket	   (
+CloseBraket	   )
+EOL		   .	
+NEWLINE    	  \n 
+NEWLINE              \r
+PLUS		  +
+MINUS		   -
+MULTIPLY	   *
+DIVIDE		   \
+COMMA		   ,
+EQUAL                   =
+Underscore              _
 
-1. extn- dox or doc
-1. eol -;
-1. par- *
-1. version
-1. new line \n
-1. tabs \t
-1. variables- any string of characters
-1. numbers
-1. special characters- any special characters
+Rules Governing language
+Sentence -> Capital Letter EOL  (each line will begin with a ‘capital letter' and end with an end of line)
+	----------------------------------------
+A paragraph conform to 3 rules; begins with a tabs, followed by a capital letter, ends with an EOL and must be >=3  sentence long
+       \t -> capital letter-> EOL-> >=3 sentence
+       ————————————————————
+ Number -> any string that spells out the digit
+       -----------------------------------------	
+ symbols (+,-,\,*)
+	 operations -> PLUS
+	 operations -> MINUS
+	 operations -> MULTIPLY
+	 operations -> DIVIDE
+	 operations -> NULL
+Hyphenated words-> Changes all hyphens (~) to underscores (_)
 
-Rules
-1. Every sentence starts with a capital letter and ends with an eol (end of line)
-2. Every new paragraph has a par(new paragraph)symbol at the beginning 
-3. All common 'i' by themselves will be changed to 'I'
-4. A version will be placed at the top of all files 
-5. Special characters can either be by themselves, in-front of a number or before an eol(end of line)
 
+
+
+Grammar for “.doc” file
+Sentence	               CapitalLetter, EOL
+Paragraphs		   \t, CapitalLetter, EOL
+Strings            	    any string
+Hyphens	                ~
+OpenBraket	    (
+CloseBraket	     )
+EOL		     ;	
+NEWLINE    	    \n 
+NEWLINE                \r
+PLUS		    +
+MINUS		    -
+MULTIPLY	    *
+DIVIDE		    \
+COMMA		    ,
+EQUAL		    =
+Number                    1,2,3,4,5,6,7,8,9
+
+
+Rules Governing language
+Sentence -> Capital Letter EOL  (each line will begin with a ‘capital letter' and end with an end of line)
+----------------------------------------
+A paragraph conform to 3 rules; begins with a tabs and an *, followed by a capital letter, ends with an EOL and must   be >=3  sentence long
+ \t -> capital letter-> EOL-> >=3 sentence
+————————————————————
+ Number -> any digit or combination of digits
+-----------------------------------------	
+ symbols (+,-,\,*)
+ operations -> PLUS
+ operations -> MINUS
+ operations -> MULTIPLY
+ operations -> DIVIDE
+ operations -> NULL
+Hyphenated words-> Changes all underscores (_) to hyphens (~)
